@@ -1613,6 +1613,21 @@ footer span,footer a{color:#c8cfc4!important}
 #program-terms .shilo-early-amount span{font-size:.65em}
 @media(max-width:560px){#program-terms .shilo-early-start{align-items:flex-start;flex-direction:column;gap:15px}#program-terms .shilo-early-amount{font-size:clamp(2.6rem,12vw,4rem)}}
 </style>
+<style>
+#shilo-films{scroll-margin-top:6rem;padding:clamp(2.8rem,6vw,6rem) clamp(1rem,4vw,3rem);color:#f7faf1;background:radial-gradient(ellipse at 50% 0,#1b260f 0,transparent 70%),#080b08;border-block:1px solid #c9ff6030;text-align:center}
+#shilo-films .shilo-films__inner{max-width:1040px;margin-inline:auto}
+#shilo-films .shilo-films__label{margin:0 0 .65rem;color:#c6f852;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.16em}
+#shilo-films h2{margin:0;font-size:clamp(1.9rem,4.2vw,4rem);line-height:1.05;letter-spacing:-.04em;font-weight:800;color:inherit}
+#shilo-films .shilo-films__lead{margin:.8rem auto 1.6rem;color:#d6dfca;font-size:clamp(.95rem,2vw,1.1rem)}
+#shilo-films .shilo-films__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.8rem,2vw,1.5rem);text-align:left}
+#shilo-films figure{min-width:0;margin:0;background:#121712;border:1px solid #d3ebad33;border-radius:1.05rem;overflow:hidden;box-shadow:0 10px 40px #0005}
+#shilo-films video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:contain;background:#000;border:0;border-radius:0}
+#shilo-films figcaption{padding:.9rem 1rem;display:flex;align-items:baseline;gap:.7rem;color:#f3f7ec;font-weight:700;line-height:1.25}
+#shilo-films figcaption span{color:#c6f852;font:700 .75rem/1.2 system-ui}
+#shilo-films .shilo-films__grid:focus-visible{outline:2px solid #c6f852;outline-offset:.3rem}
+#shilo-films .shilo-films__hint{display:none;color:#d6dfca;margin:0 0 .8rem;font-size:.85rem}
+@media(max-width:640px){#shilo-films .shilo-films__grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(83%,18rem);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.65rem;scrollbar-color:#799934 #151815}#shilo-films figure{scroll-snap-align:start}#shilo-films .shilo-films__hint{display:block}}
+</style>
 </head>
 <body>
 
@@ -1710,6 +1725,28 @@ footer span,footer a{color:#c8cfc4!important}
     </section>
 
 
+
+<section id="shilo-films" aria-labelledby="shilo-films-title">
+  <div class="shilo-films__inner">
+    <p class="shilo-films__label">SHiLO 50 · ВИДЕО</p>
+    <h2 id="shilo-films-title">Риелтор нового поколения</h2>
+    <p class="shilo-films__lead">Три ролика о том, как меняется профессия.</p>
+    <p class="shilo-films__hint">Листайте, чтобы увидеть все три ролика →</p>
+    <div class="shilo-films__grid" tabindex="0" role="group" aria-label="Три видеоролика SHiLO 50">
+      <figure><video controls playsinline preload="none" width="720" height="1280" poster="shilo-evolution.webp" aria-label="Рынок меняется. А вы успеваете?"><source src="shilo-evolution.mp4" type="video/mp4">Ваш браузер не поддерживает видео.</video><figcaption><span aria-hidden="true">01</span>Рынок меняется. А вы успеваете?</figcaption></figure>
+      <figure><video controls playsinline preload="none" width="720" height="1280" poster="shilo-night-city.webp" aria-label="Эволюция профессии"><source src="shilo-night-city.mp4" type="video/mp4">Ваш браузер не поддерживает видео.</video><figcaption><span aria-hidden="true">02</span>Эволюция профессии</figcaption></figure>
+      <figure><video controls playsinline preload="none" width="720" height="1280" poster="shilo-system-update.webp" aria-label="Доступно обновление"><source src="shilo-system-update.mp4" type="video/mp4">Ваш браузер не поддерживает видео.</video><figcaption><span aria-hidden="true">03</span>Доступно обновление</figcaption></figure>
+    </div>
+  </div>
+</section>
+<script>
+(() => {
+  const films = document.querySelectorAll('#shilo-films video');
+  for (const film of films) film.addEventListener('play', () => {
+    for (const other of films) if (other !== film) other.pause();
+  });
+})();
+</script>
 
 <section id="expert" class="leaders-presentation" aria-label="Руководители проекта SHiLO 50">
   <div class="leaders-presentation-inner">

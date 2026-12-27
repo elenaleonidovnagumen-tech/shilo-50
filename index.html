@@ -2661,6 +2661,55 @@ footer span,footer a{color:#c8cfc4!important}
   <h2 id="shilo-pro-growth-title">От «где брать клиентов?» <span>к конкретным действиям.</span></h2>
   <p class="pro-lead">«Вести соцсети» и «привлекать клиентов» — не одно и то же. Можно весь день делать контент и так и не ответить на главный вопрос: откуда придёт следующий клиент и что поможет довести его до сделки?</p>
   <p class="pro-lead">В <strong>SHiLO PRO</strong> мы займёмся именно этим. Я предложу несколько направлений на выбор. Вы выбираете канал, который подходит Вашей практике, получаете пошаговый план и сразу применяете его: что запустить или изменить, как принимать заявки и что делать дальше, чтобы разговор не закончился на «я подумаю».</p>
+<style>
+.shilo-pro-growth .pro-jarvis{--level:0;display:grid;grid-template-columns:minmax(160px,.75fr) minmax(0,1.25fr);align-items:center;gap:clamp(.5rem,3vw,2rem);margin:2rem 0 0;padding:clamp(.75rem,2.5vw,1.75rem);border:1px solid #aef03f54;border-radius:1.1rem;background:radial-gradient(ellipse at 20% 50%,#202f12 0%,#0c120a 54%,#090d08);box-shadow:inset 0 1px #efffbd14;color:#f7f8f3}
+.pro-jarvis-svg{display:block;width:100%;max-width:19rem;margin:auto;overflow:visible}
+.pro-jarvis-orbit,.pro-jarvis-core,.pro-jarvis-aura{transform-origin:160px 114px}
+.pro-jarvis-orbit{animation:shilo-voice-orbit 11s linear infinite;animation-play-state:paused}
+.pro-jarvis-orbit-alt{animation-duration:17s;animation-direction:reverse}
+.pro-jarvis.is-playing .pro-jarvis-orbit{animation-play-state:running}
+.pro-jarvis-core{transform:scale(calc(1 + var(--level)*.18))}
+.pro-jarvis-aura{transform:scale(calc(1 + var(--level)*.2));opacity:calc(.65 + var(--level)*.35)}
+@keyframes shilo-voice-orbit{to{transform:rotate(360deg)}}
+.shilo-pro-growth .pro-jarvis-label{margin:0 0 .4rem;color:#c4f600;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;font-weight:750}
+.shilo-pro-growth .pro-jarvis-title{margin:0 0 .9rem;font-size:clamp(1.2rem,2.6vw,1.7rem);line-height:1.18;letter-spacing:-.02em}
+.pro-jarvis audio{display:block;width:100%;height:54px;color-scheme:dark}
+.pro-jarvis :focus-visible{outline:2px solid #d6ff69;outline-offset:3px}
+@media(max-width:640px){.shilo-pro-growth .pro-jarvis{grid-template-columns:minmax(0,1fr);gap:0}.pro-jarvis-svg{max-width:13rem}}
+@media(prefers-reduced-motion:reduce){.pro-jarvis-orbit{animation:none}.pro-jarvis-core,.pro-jarvis-aura{transform:none}}
+</style>
+  <figure class="pro-jarvis" aria-labelledby="shilo-voice-title">
+    <svg viewBox="0 0 320 230" aria-hidden="true" focusable="false" class="pro-jarvis-svg">
+<defs>
+ <radialGradient id="sh-voice-core" cx="36%" cy="29%" r="75%"><stop stop-color="#ecffa4"/><stop offset=".25" stop-color="#9cd435"/><stop offset=".55" stop-color="#2a4e18"/><stop offset=".82" stop-color="#0d1c0b"/><stop offset="1" stop-color="#060a05"/></radialGradient>
+ <radialGradient id="sh-voice-aura"><stop stop-color="#baff26" stop-opacity=".53"/><stop offset="1" stop-color="#baff26" stop-opacity="0"/></radialGradient>
+ <linearGradient id="sh-voice-ring" x2="1" y2="1"><stop stop-color="#d9fe83" stop-opacity=".9"/><stop offset=".55" stop-color="#8bbd49" stop-opacity=".2"/><stop offset="1" stop-color="#beff41" stop-opacity=".9"/></linearGradient>
+ <clipPath id="sh-voice-sphere"><circle cx="160" cy="114" r="39"/></clipPath>
+</defs>
+<g fill="none" stroke="#c4f600" opacity=".24"><circle cx="160" cy="114" r="88" stroke-dasharray="1 7"/><circle cx="160" cy="114" r="78"/><path d="M160 16v10m0 176v10M62 114h10m176 0h10M90 44l7 7m126 126 7 7m0-140-7 7M97 177l-7 7"/></g>
+<circle class="pro-jarvis-aura" cx="160" cy="114" r="79" fill="url(#sh-voice-aura)"/>
+<g class="pro-jarvis-orbit"><g transform="rotate(-27 160 114)" fill="none" stroke="url(#sh-voice-ring)"><ellipse cx="160" cy="114" rx="110" ry="38" stroke-width="1.4"/><ellipse cx="160" cy="114" rx="118" ry="43" stroke-width=".7" stroke-dasharray="19 6 3 8"/><circle cx="270" cy="114" r="3.2" fill="#e9ffae"/></g></g>
+<g class="pro-jarvis-orbit pro-jarvis-orbit-alt"><g transform="rotate(53 160 114)" fill="none" stroke="#c1fb59" opacity=".65"><ellipse cx="160" cy="114" rx="83" ry="55" stroke-width=".9"/><circle cx="77" cy="114" r="2.4" fill="#d8ff80"/></g></g>
+<g class="pro-jarvis-core">
+<circle cx="160" cy="114" r="39" fill="url(#sh-voice-core)" stroke="#bcff52" stroke-opacity=".73"/>
+<g clip-path="url(#sh-voice-sphere)" stroke="#d5ff83" opacity=".44" fill="none" stroke-width=".65"><ellipse cx="160" cy="114" rx="16" ry="39"/><ellipse cx="160" cy="114" rx="30" ry="39"/><ellipse cx="160" cy="114" rx="39" ry="13"/><ellipse cx="160" cy="114" rx="39" ry="27"/><path d="M119 114h82"/></g>
+<circle cx="160" cy="114" r="46" fill="none" stroke="#caff55" stroke-opacity=".63" stroke-dasharray="18 7 5 10"/>
+</g>
+</svg>
+    <figcaption>
+      <p class="pro-jarvis-label">Аудиосообщение</p>
+      <h3 class="pro-jarvis-title" id="shilo-voice-title">Чем отличаются тарифы SHiLO 50 и SHiLO Pro</h3>
+      <audio aria-labelledby="shilo-voice-title" controls preload="metadata" src="media/shilo-tariffs-elena.mp3"><a href="media/shilo-tariffs-elena.mp3">Открыть аудиосообщение</a></audio>
+    </figcaption>
+  </figure>
+<script>
+(()=>{const panel=document.querySelector('.pro-jarvis'),audio=panel.querySelector('audio'),levels='011111232224zzu9vpn83zzf9zy63fzvcpo3tlcenp7wohcc8os4hik625ljhf3ge5mcf83i4eqv74igpz669gfd89eln3rzz5jeaszldgc756dupkzzg4322dmk3zvo4tzgq4zzsthh7kc78j3qhfmgnjzz5qwmgmf222221mnzyzuzh45yyrlldzybfurizetumdd8gnazt9yif3voljm722fzzozzti5ntzrtolsbup41ipxbwzanqx82pfnl3gklkhdiqo5drjjkgruxi535zyzw68zzmgmmlvt6hfsijde59d2221zimlc825goohls8a9ksib7m7begr82lffhpsqzo4pgvzmcga2zzo8zzjcoceulf8rnbhff21gqh5332almkeqydnnquwjkko89jdb6dif42bh2j9ngddrcegmc9be9112e6321clmollfodd5kfjmzufkepoulcind3zzwhqsg5hvjzroke24uq6kj2oibnxnh5baknhjgb332ngnuickeejgbglhf63ibca252ofbg7ee811dnmkjifeh8g3bnejagnieapomltmwdomhobsytqi4ghc2er5932226ncgzsqjdi9ijhelkva2p5igjndfszslrgg2ee3h322dzpzcj8rgrrk6ehmaf8d3wmbfazzzl3e2hol2bfg2g7312532215zzzq8tbevzphob22324lkjigmz9kxtomljgfggfprrzsiumo9j6nffggk53dzh51ltgtzzwb2gkihggbfzzzwuexkaixdsrjquh3zlelovtcja8s5r72cxxzqe232hzjzwhnkp7mhslt3zzcvjh2tzzmnsm4kikc71134322iqsvx7tuawljfedjoyzor7endni3ij3ncgjhgquhtrg8wjk41osamltle3lji87xtwkyfb8lkfb8k7x632esjojeecdkleb4jg3oghceghh8lfhqhbjnc2ifrn5vd424jkoflcjdimk5h9nspzv3tjoait5ljifgjjjjiggfkmdzlsnjfbe8zjhoop3111111111mqzrtzuuhjg9c2322oaslhsvifztbatrnlktaqozzzzmzqaqksako3oxjz82os9occ9333uzpnlzwzt5ip6ob2n9ekkllrnelkkzekrzih6ipo9qxpq5kjheaek62jnbn5fkwlbeoeh5aoebl7jlbqbfmhm41jp8342czlym3mtl5zz5bxsvqrakpfmbwddjjwsmbf734441mzvzzqcisxsbzvzzl6ieqowzyohjb5ahni3ihhg3eicstzuiohhmjaizzytpjuupduzzo421lpkjzzzl7rzx5vr6c3344532zvlzzvvukoy92fnjwdyp32wvcrbuerzusj4qg39o4pbhqsm3hbhjcffl3orcj8f2lb9khis6stftud2l7dprsijdltla24229hcndznpmlqqlik51kmnlhfgebltzszzthn3nfgfrl5236jkkavlzrzzun5xfkrnm9zpjmtf2tpjnoreihm9g28jhkiijghfc3wbpozls4ov75hvok8zlk7k9qzzarofnfbl3n9wjmip4431szzzwzkzzmzjonnztimk4ldgzzk69mhedefcefcqyjte9e93rizajg3mc29ggzgj9fdf8tpo83322hijihgdgff8bzzqhzmkmdlkg3kntxzubd9dggakqdl8pkvqm7jjjbg6482hhfb9ki7jdc6ehdj9eelei431zzsrlnlouplf8fqdocf7j4gk3g5n4hfehhdgc92332zsshzzdmfkh93digeizzwo54schjml3sg4dgtmxnpcf4dlcfri33igsojidkr56dh4jibfe342xza43zyupenlp5kqphae4kpk3ntfedejvurifm3calwvvf5ulc4o7hffkaatijnegioef43228oojpzowmdsq7mehdvi38mied96pn9dzr7ltqis4lmauucec4zldjidbnm32vw5hefcjssq92cfn85j3ee8odjd94uyl4fdd32331kydqtoetherzsh4hge3be8to5prjpad6fkhnmdbgbglhha8dheajp426mur4gknoooahv4ca5ckrh2edaahhli3gihc224326mlmj5gahjjhghdegdklcloja2qplghjged75sagd2ie32217flsxa7jkh7eejhmsjehaihhf5d2hqjc3l6aizv5s3hluv933211ehiifdfdcba79qzzpqzzyf6fcyf8ondntvdjodcktzzj322ixyzwg6femsgzfhgdmq4zmkf7dekmj9dhe8ei9n7fjhcih5ng5hzzch3adk623221gqzzzpzlhni3ycmd9hfll3mxnzll6fghangbixnp2mtedfijkagjlf443zqzzw6jbhvzidldlgp9tw5lomn4ikmqpfv5gnloajeyqfkbixth9a4ehd37gbglim9ysflcglgchrqffb78452k5qzj8jqqqoetmnwcawz5qsmnmypibe6c9ddc5bfvqlg2iioy7qslgd8w62pppk33322ddhknkjjhhkjfsprzzzs9ahimzxoicfganmjnpmfdd2111111112mkipzzvi9lgjhemljlci9ikg89a5jvrddegh6nfnd2sq9uy93321zqrptro4qrl8rl6p39ogd76zhitc5ggifkeb3clnmd621ek3lg2fbhcdbdcejxp65fbbd2rhahmfb3221hijiliee3mef83eccea8cbba7ca3chb3jaijqsdlzzhhkb218f6nntaa3e86ai9beojee91e9d31dizjihic97332r4qktl8jkem6leodc79cjaa2dbaccacge65eec16c9e9253222344421uzx64puqqnkhe7zzm52dpxzne9ejzzfzeipttk357ctelxzlohdqp4kswzxmmg6oogplj3fynbkmici6ea4';let frame=0,smooth=0;
+function tick(){const pos=Math.min(levels.length-1,Math.floor(audio.currentTime*12));const level=parseInt(levels.charAt(pos),36)/35||0;smooth+=(level-smooth)*.23;panel.style.setProperty('--level',smooth.toFixed(3));frame=requestAnimationFrame(tick);}
+function stop(){cancelAnimationFrame(frame);frame=0;smooth=0;panel.classList.remove('is-playing');panel.style.setProperty('--level','0');}
+audio.addEventListener('playing',()=>{panel.classList.add('is-playing');if(!frame)tick();});
+for(const type of ['pause','ended','waiting','error','emptied'])audio.addEventListener(type,stop);
+})();
+</script>
   <h3 class="pro-channels-title">Каналы привлечения, которые можно прокачать</h3>
   <div class="pro-channels">
     <article class="pro-channel"><span class="pro-number">01</span><h3>Цифровая расклейка и Avito Business</h3><p>Системное присутствие там, где клиенты ищут и проверяют специалистов: Ozon, Яндекс, 2ГИС и другие онлайн-площадки. Оформление профилей, публикация информации и упоминаний, а также продвижение на Avito Business — упаковка объявлений, рекламные инструменты и работа с входящими обращениями.</p></article>
